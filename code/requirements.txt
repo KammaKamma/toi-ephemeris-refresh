@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+astropy
+numba
+urllib3
+tess-point
+matplotlib

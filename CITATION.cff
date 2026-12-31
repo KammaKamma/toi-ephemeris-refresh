@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "TOI Ephemeris Refresh"
+message: "If you use this catalogue or code, please cite it together with the data sources named in the README."
+type: dataset
+authors:
+  - alias: KammaKamma
+    name: KammaKamma
+version: 1.0.0
+license: CC-BY-4.0
+keywords: [exoplanets, TESS, transits, ephemerides, astronomy]

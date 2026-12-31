@@ -1,0 +1,5 @@
+__pycache__/
+lc/
+fits.jsonl
+toi.csv
+lost-transits/
